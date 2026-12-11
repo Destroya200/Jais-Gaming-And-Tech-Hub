@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://destroya200.github.io/Jais-Gaming-And-Tech-Hub/sitemap.xml

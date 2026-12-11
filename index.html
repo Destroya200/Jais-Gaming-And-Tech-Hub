@@ -587,6 +587,41 @@
       height: 88px;
     }
 
+    .showcase-grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .showcase-card {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .showcase-specs {
+      display: grid;
+      gap: .5rem;
+      margin: .85rem 0 0;
+    }
+
+    .showcase-specs div {
+      padding-top: .45rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .showcase-specs dt {
+      color: var(--subtle);
+      font-size: .64rem;
+      font-weight: 800;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+
+    .showcase-specs dd {
+      margin: .12rem 0 0;
+      color: var(--ink);
+      font-size: .8rem;
+      font-weight: 650;
+    }
+
     .card:nth-child(3n + 2) .card-icon {
       border-color: rgba(212, 67, 56, .2);
       background: rgba(212, 67, 56, .08);
@@ -1064,6 +1099,7 @@
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#gaming">Gaming</a>
+        <a href="#setup-showcase">Setup Showcase</a>
         <a href="#now-playing">Now Playing</a>
         <a href="#progress">Progress</a>
         <a href="#warcraft">Warcraft III</a>
@@ -1208,6 +1244,89 @@
             </div>
             <h3>Nintendo Switch OLED</h3>
             <p>Nintendo exclusives, Pokémon, and portable gaming wherever the day goes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="setup-showcase" aria-labelledby="setup-showcase-title">
+      <div class="shell">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">The setup at a glance</span>
+            <h2 id="setup-showcase-title">Setup Showcase.</h2>
+          </div>
+          <p class="section-intro">A visual overview of the PC, consoles, VR, and Macs featured across the site.</p>
+        </div>
+        <div class="card-grid showcase-grid">
+          <article class="card device-card showcase-card" aria-labelledby="showcase-pc-title">
+            <span class="card-icon" aria-hidden="true">⌁</span>
+            <h3 id="showcase-pc-title">Gaming PC</h3>
+            <dl class="showcase-specs" aria-label="Gaming PC specifications">
+              <div><dt>Processor</dt><dd>Intel Core i5-12400</dd></div>
+              <div><dt>Graphics</dt><dd>NVIDIA RTX 4060 Ti</dd></div>
+              <div><dt>Memory</dt><dd>16 GB RAM</dd></div>
+              <div><dt>Gaming</dt><dd>1440p &amp; 4K</dd></div>
+            </dl>
+          </article>
+          <article class="card device-card showcase-card" aria-labelledby="showcase-ps5-title">
+            <div class="device-art" aria-hidden="true">
+              <svg viewBox="0 0 280 112" focusable="false">
+                <ellipse cx="140" cy="99" rx="54" ry="5" fill="#05070b" opacity=".65"/>
+                <path d="M114 18h52v76h-52z" fill="#282620" stroke="#4b4335" stroke-width="1.5"/>
+                <path d="m108 13-14 9 6 65 15 8 6-5-5-68z" fill="#ece1cd"/>
+                <path d="m172 13 14 9-6 65-15 8-6-5 5-68z" fill="#d6c9b3"/>
+                <path d="M121 26h38v3h-38z" fill="#6f5b41" opacity=".7"/>
+                <text x="140" y="58" fill="#d44738" font-family="system-ui, sans-serif" font-size="16" font-weight="850" letter-spacing="-1.5" text-anchor="middle">PS</text>
+                <text x="140" y="72" fill="#b9ad97" font-family="system-ui, sans-serif" font-size="5.5" font-weight="700" letter-spacing="1.1" text-anchor="middle">PLAYSTATION</text>
+              </svg>
+            </div>
+            <h3 id="showcase-ps5-title">PlayStation 5</h3>
+          </article>
+          <article class="card device-card showcase-card" aria-labelledby="showcase-ps4-title">
+            <div class="device-art" aria-hidden="true">
+              <svg viewBox="0 0 280 112" focusable="false">
+                <ellipse cx="140" cy="95" rx="99" ry="6" fill="#05070b" opacity=".65"/>
+                <path d="m47 53 24-19h142l20 18-21 17H68z" fill="#2a2823" stroke="#51483a" stroke-width="1.5"/>
+                <path d="M68 69h144v12H68z" fill="#1a1a17" stroke="#454034" stroke-width="1"/>
+                <path d="M72 71h137" stroke="#806546" stroke-width="1"/>
+                <text x="88" y="57" fill="#d44738" font-family="system-ui, sans-serif" font-size="12" font-weight="850" letter-spacing="-1" text-anchor="middle">PS</text>
+                <text x="111" y="76" fill="#b9ad97" font-family="system-ui, sans-serif" font-size="5.5" font-weight="700" letter-spacing="1" text-anchor="middle">PLAYSTATION</text>
+                <circle cx="203" cy="75" r="2" fill="#d44738"/>
+              </svg>
+            </div>
+            <h3 id="showcase-ps4-title">PlayStation 4</h3>
+          </article>
+          <article class="card device-card showcase-card" aria-labelledby="showcase-switch-title">
+            <div class="device-art" aria-hidden="true">
+              <svg viewBox="0 0 280 112" focusable="false">
+                <rect x="83" y="17" width="114" height="80" rx="11" fill="#2a2823" stroke="#5c5446" stroke-width="1.5"/>
+                <rect x="91" y="24" width="98" height="57" rx="4" fill="#121411"/>
+                <path d="M98 31h84v43H98z" fill="#25231c"/>
+                <path d="M105 67c18-17 42-19 69-22v29h-76z" fill="#433523" opacity=".75"/>
+                <rect x="54" y="20" width="31" height="75" rx="10" fill="#d44738"/>
+                <rect x="195" y="20" width="31" height="75" rx="10" fill="#d69638"/>
+                <circle cx="69.5" cy="38" r="3.5" fill="#25130d"/>
+                <circle cx="69.5" cy="51" r="2.5" fill="#25130d"/>
+                <path d="M204 38h12M210 32v12" stroke="#21150b" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="210" cy="58" r="2.5" fill="#21150b"/>
+                <circle cx="219" cy="66" r="2.5" fill="#21150b"/>
+                <text x="140" y="91" fill="#e1d4bc" font-family="system-ui, sans-serif" font-size="6.5" font-weight="750" letter-spacing="1.25" text-anchor="middle">NINTENDO</text>
+              </svg>
+            </div>
+            <h3 id="showcase-switch-title">Nintendo Switch OLED</h3>
+          </article>
+          <article class="card device-card showcase-card" aria-labelledby="showcase-psvr-title">
+            <span class="card-icon" aria-hidden="true">VR</span>
+            <h3 id="showcase-psvr-title">PSVR</h3>
+          </article>
+          <article class="card device-card showcase-card" aria-labelledby="showcase-mac-mini-title">
+            <span class="card-icon" aria-hidden="true">⌘</span>
+            <h3 id="showcase-mac-mini-title">Mac mini · 2011</h3>
+          </article>
+          <article class="card device-card showcase-card" aria-labelledby="showcase-imac-title">
+            <span class="card-icon" aria-hidden="true">▣</span>
+            <h3 id="showcase-imac-title">iMac · Late 2015</h3>
           </article>
         </div>
       </div>
